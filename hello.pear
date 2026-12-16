@@ -1,0 +1,13 @@
+> "init.p"
+
+f main() -> i32 {
+    write("*");
+    for(i32 i = 0; i lt 10; i++){
+        for(i32 j = 0; j lt i; j++){
+           write("*"); 
+           write("*");
+        }
+        write("\n");
+    }
+    ret 0;
+}

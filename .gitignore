@@ -1,0 +1,55 @@
+# Pré-requisitos e dependências
+*.d
+
+# Ficheiros objeto
+*.o
+*.ko
+*.obj
+*.elf
+
+# Saída do linker
+*.ilk
+*.map
+*.exp
+
+# Cabeçalhos pré-compilados
+*.gch
+*.pch
+
+# Bibliotecas estáticas e partilhadas (inclui DLLs do Windows)
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executáveis
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Ficheiros de depuração (debug)
+*.dSYM/
+*.su
+*.idb
+*.pdb
+*.dwo
+
+# Módulos do kernel (Linux)
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+./~
+~
+
